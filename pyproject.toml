@@ -1,0 +1,24 @@
+[project]
+name = "note-api"
+version = "0.1.0"
+description = "REST API for notes management"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.0",
+    "sqlmodel>=0.0.38",
+    "uvicorn>=0.34.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.0",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = "env"
+include = ["app"]
+typeCheckingMode = "basic"
+
+[tool.ruff]
+src = ["app"]
